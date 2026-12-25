@@ -44,9 +44,9 @@ class TestLastTradingDay:
     def test_sunday_returns_friday(self):
         assert last_trading_day(date(2025, 1, 19)) == date(2025, 1, 17)
 
-    def test_new_year_returns_previous_friday(self):
-        # 1er jan 2025 = mercredi → dernier jour ouvré = vendredi 27 déc 2024
-        assert last_trading_day(date(2025, 1, 1)) == date(2024, 12, 27)
+    def test_new_year_returns_previous_session(self):
+        # 1er jan 2025 = mercredi → la BRVM a coté le mardi 31 déc 2024 (Composite : 276,02)
+        assert last_trading_day(date(2025, 1, 1)) == date(2024, 12, 31)
 
 
 class TestTradingDaysRange:
