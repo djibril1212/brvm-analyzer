@@ -46,18 +46,18 @@ def make_sample_session(session_date: date = date(2025, 1, 15)) -> MarketSession
 
     return MarketSession(
         session_date=session_date,
-        composite=IndexData(value=218.45, variation_pct=0.73),
-        brvm30=IndexData(value=109.23, variation_pct=0.55),
-        prestige=IndexData(value=95.10, variation_pct=0.12),
+        composite=IndexData(name="BRVM Composite", value=218.45, variation_pct=0.73),
+        brvm30=IndexData(name="BRVM 30", value=109.23, variation_pct=0.55),
+        prestige=IndexData(name="BRVM Prestige", value=95.10, variation_pct=0.12),
         advancing=18,
         declining=12,
         unchanged=17,
         market_cap=7_850_000_000_000,
         stocks=stocks,
         sectors=[
-            SectorData(name="Finances", value=320.15, variation_pct=1.12),
-            SectorData(name="Télécoms", value=158.20, variation_pct=-0.45),
-            SectorData(name="Industries", value=270.88, variation_pct=0.23),
+            SectorData(name="Finances", value=320.15, variation_pct=1.12, annual_variation_pct=0.0, avg_per=None, volume=0, value_traded=0.0),
+            SectorData(name="Télécoms", value=158.20, variation_pct=-0.45, annual_variation_pct=0.0, avg_per=None, volume=0, value_traded=0.0),
+            SectorData(name="Industries", value=270.88, variation_pct=0.23, annual_variation_pct=0.0, avg_per=None, volume=0, value_traded=0.0),
         ],
         announcements="Aucune annonce particulière.",
     )
